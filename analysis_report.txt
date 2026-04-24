@@ -1,0 +1,7 @@
+
+Time: 2026-02-27 19:57:38.095202
+URL: https://check.torproject.org/
+Risk Level: MEDIUM
+Score: 6
+Findings: {'Privacy': ['tor', 'browser', 'privacy']}
+------------------------------------------------------------

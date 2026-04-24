@@ -1,0 +1,10 @@
+2026-02-27 19:49:10.635597
+URL: https://check.torproject.org/
+Score: 0
+Keywords: []
+----------------------------------------
+2026-02-27 19:53:08.052186
+URL: https://check.torproject.org/
+Score: 12
+Keywords: ['tor', 'browser', 'privacy']
+----------------------------------------

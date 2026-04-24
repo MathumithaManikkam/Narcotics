@@ -1,0 +1,7 @@
+
+Time: 2026-02-27 20:02:06.076086
+URL: https://check.torproject.org/
+Status: ⚠️ MEDIUM RISK
+Score: 6
+Findings: ["General Privacy: ['tor', 'browser', 'privacy']"]
+------------------------------------------------------------

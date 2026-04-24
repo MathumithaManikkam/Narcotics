@@ -1,0 +1,2 @@
+Timestamp,URL,Risk Score,Findings,Vulnerabilities
+2026-02-27 20:53:03.731934,https://check.torproject.org/,5,Narcotics: meth,Server exposed: Apache|Missing CSP protection
